@@ -1,0 +1,30 @@
+# Nur Diş & Dental Klinik — https://nurdisdentalklinik.github.io/Nurdis-site/
+User-agent: *
+Allow: /
+
+# Yapay zekâ arama ve öneri botları: klinik bilgisi bilerek açık tutulur
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://nurdisdentalklinik.github.io/Nurdis-site/sitemap.xml
